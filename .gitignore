@@ -1,0 +1,17 @@
+# Foundry build artifacts
+cache/
+out/
+broadcast/
+
+# Dependencies
+lib/
+
+# Environment variables
+.env
+.keystore
+
+# zkSync
+zkout/
+
+# macOS
+.DS_Store
